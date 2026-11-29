@@ -4,8 +4,8 @@ chcp 65001 >nul
 set JAR_URL=https://github.com/vizoros/peer/releases/latest/download/vfy-install.jar
 
 :: Terminal configuration (minimum values for progressbar)
-set VFY_TTY_ROW=30
-set VFY_TTY_COLUMN=135
+set VFY_TTY_ROW=25
+set VFY_TTY_COLUMN=125
 
 :: Get current console size
 for /f "tokens=2 delims=:" %%a in ('mode con ^| findstr "Lines"') do for /f "tokens=* delims= " %%b in ("%%a") do set CUR_ROWS=%%b
