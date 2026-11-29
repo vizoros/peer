@@ -3,8 +3,8 @@
 JAR_URL="https://github.com/vizoros/peer/releases/latest/download/vfy-install.jar"
 
 # Terminal configuration (minimum values for progressbar)
-MIN_ROWS=45
-MIN_COLS=145
+MIN_ROWS=30
+MIN_COLS=135
 
 # Function to resize terminal to minimum dimensions
 resizeterminal() {
