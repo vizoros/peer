@@ -78,6 +78,8 @@ Bash 3.2.57+ is supported, which is the default and included in macOS; the lates
 <details>
 <summary><img src="./Windows.png" alt="Windows logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>Windows prerequisite and important notes</b></summary>
 
+Tested on Windows 10 and Windows 11, however, it should work Windows Server although it is untested.
+
 Supported: **WSL2 and Hyper-V** and **Command Prompt (cmd.exe)** See Linux for prerequisite and important notes 
 Not officially supported: Cygwin and MSYS, although they *should* work.
 
@@ -87,7 +89,7 @@ Not officially supported: Cygwin and MSYS, although they *should* work.
 
 Pick your system and follow the 3 mini-steps. Each one tells you how to open a terminal (the window where you paste the command) and gives you the command to paste.
 
-#### <img src="./Windows.png" alt="Windows logo" height="48" align="absmiddle">&nbsp;&nbsp;Windows 10/11
+#### <img src="./Windows.png" alt="Windows logo" height="48" align="absmiddle">&nbsp;&nbsp;Windows
 
 1. Open File Explorer and create a new folder named `peer`.
 2. Open that folder, click the address bar at the top, type `cmd`, and press Enter. A black window opens. That's your terminal.
@@ -109,7 +111,7 @@ curl -fsSLO [https://raw.githubusercontent.com/vizoros/peer/main/install-headles
 curl -fsSL [https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh](https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh) | bash
 ```
 
-#### <img src="./Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;Linux and WSL2
+#### <img src="./Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;Linux and Windows Subsystem for Linux (WSL2)
 
 1. Open your Terminal app.
 2. Type `mkdir peer && cd peer` and press Enter. This makes a folder named `peer` and moves into it.
