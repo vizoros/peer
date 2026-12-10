@@ -50,7 +50,7 @@ Install them like any other app, then you're set.
 | :--- | :--- |
 | **Operating system** | Most Linux distributions (Debian/glibc-based), macOS, Windows 10/11 |
 | **Docker** | Latest stable version, installed with the **default installation** settings (required): [Docker for Mac](https://docs.docker.com/desktop/install/mac-install/) · [Docker for Windows](https://docs.docker.com/desktop/install/windows-install/) |
-| **Java** | Version 1.8 or newer is the **minimum required** to install: [Adoptium Temurin](https://adoptium.net/temurin/releases/) |
+| **Java** | Version 1.8 or newer/latest is the **minimum required** to install: [Adoptium Temurin](https://adoptium.net/temurin/releases/) |
 | **Memory** | Docker container needs approximately 3 GB minimum |
 | **Permissions** | You need permission to install apps on your computer (administrator rights). Docker's installer asks for this. |
 
@@ -62,7 +62,7 @@ Install the required packages first:
 ```bash
 sudo apt install bash bind9-dnsutils ncurses openjdk-21-jre-headless
 ```
-Works in WSL2 Ubuntu as well.
+Works in Windows Subsystem for Linux (WSL2) Ubuntu as well.
 
 If Docker commands fail with a permission error, add your user to the `docker` group or ask your administrator.
 
@@ -119,7 +119,7 @@ curl -fsSL [https://raw.githubusercontent.com/vizoros/peer/main/install-headless
 curl -fsSL [https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh](https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh) | bash
 ```
 
-### 🎉 That's it. You now have your own peer.
+### 🎉 That's it! You now have your own peer that others can connect to from anywhere on the internet or your local network.
 
 > 🎥 Prefer to watch? See the [video walkthroughs](https://bit.ly/vzos-youtube).
 
