@@ -141,6 +141,8 @@ Vizoros gives you **your own network for your own things**. Some ideas:
 - 🏡 **Run a private network** for your family, club, or classroom, with no accounts to manage.
 - 🎓 **Learn how decentralized networks work** by building one yourself, in minutes.
 
+Easy to understand videos on Youtube will be forthcoming.
+
 Vizoros is built for sharing your own content and services. Please respect copyright and the law, and be a good citizen.
 
 ---
