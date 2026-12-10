@@ -55,7 +55,7 @@ Install them like any other app, then you're set.
 | **Permissions** | You need permission to install apps on your computer (administrator rights). Docker's installer asks for this. |
 
 <details>
-<summary><img src="./Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>Linux</b></summary>
+<summary><img src="./Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>Linux prerequisite and important notes</b></summary>
 
 Install the required packages first:
 
@@ -63,6 +63,7 @@ Install the required packages first:
 sudo apt install bash bind9-dnsutils ncurses openjdk-21-jre-headless
 ```
 Works in WSL2 Ubuntu as well.
+
 If Docker commands fail with a permission error, add your user to the `docker` group or ask your administrator.
 
 </details>
