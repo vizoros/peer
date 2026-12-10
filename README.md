@@ -47,37 +47,37 @@ No manuals. No config files. No settings to figure out. No account or login.
 Install them like any other app, then you're set.
 
 | Requirement | Details |
-|---|---|
-| **Operating system** | Most Linux distributions (Debian/glibc based), macOS, Windows 10/11 |
+| :--- | :--- |
+| **Operating system** | Most Linux distributions (Debian/glibc-based), macOS, Windows 10/11 |
 | **Docker** | Latest stable version, installed with the **default installation** settings (required): [Docker for Mac](https://docs.docker.com/desktop/install/mac-install/) · [Docker for Windows](https://docs.docker.com/desktop/install/windows-install/) |
 | **Java** | Version 1.8 or newer is the **minimum required** to install: [Adoptium Temurin](https://adoptium.net/temurin/releases/) |
 | **Memory** | Docker container needs approximately 3 GB minimum |
 | **Permissions** | You need permission to install apps on your computer (administrator rights). Docker's installer asks for this. |
 
 <details>
-<summary><b>🐧 Linux without a desktop (headless / WSL2 Ubuntu)</b></summary>
+<summary><img src="./Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>Linux</b></summary>
 
 Install the required packages first:
 
 ```bash
 sudo apt install bash bind9-dnsutils ncurses openjdk-21-jre-headless
 ```
-
+Works in WSL2 Ubuntu as well.
 If Docker commands fail with a permission error, add your user to the `docker` group or ask your administrator.
 
 </details>
 
 <details>
-<summary><b>🍎 macOS notes</b></summary>
+<summary><img src="./macOS.png" alt="macOS logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>macOS prerequisite and important notes</b></summary>
 
 Bash 3.2.57+ is supported, which is the default and included in macOS; the latest Bash from [Homebrew](https://brew.sh/) is ideal.
 
 </details>
 
 <details>
-<summary><b>🪟 Windows notes</b></summary>
+<summary><img src="./Windows.png" alt="Windows logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>Windows prerequisite and important notes</b></summary>
 
-Supported: **WSL2** and **Command Prompt (cmd.exe)**.
+Supported: **WSL2 and Hyper-V** and **Command Prompt (cmd.exe)** See Linux for prerequisite and important notes 
 Not officially supported: Cygwin and MSYS, although they *should* work.
 
 </details>
@@ -86,36 +86,36 @@ Not officially supported: Cygwin and MSYS, although they *should* work.
 
 Pick your system and follow the 3 mini-steps. Each one tells you how to open a terminal (the window where you paste the command) and gives you the command to paste.
 
-#### 🪟 Windows 10/11
+#### <img src="./Windows.png" alt="Windows logo" height="48" align="absmiddle">&nbsp;&nbsp;Windows 10/11
 
 1. Open File Explorer and create a new folder named `peer`.
 2. Open that folder, click the address bar at the top, type `cmd`, and press Enter. A black window opens. That's your terminal.
 3. Copy and paste this command, then press Enter:
 
 ```bat
-curl -fsSLO https://raw.githubusercontent.com/vizoros/peer/main/install-headless.cmd && cmd /c install-headless.cmd
+curl -fsSLO [https://raw.githubusercontent.com/vizoros/peer/main/install-headless.cmd](https://raw.githubusercontent.com/vizoros/peer/main/install-headless.cmd) && cmd /c install-headless.cmd
 ```
 
 *(Using WSL2? Follow the Linux steps below instead.)*
 
-#### 🍎 macOS
+#### <img src="./macOS.png" alt="macOS logo" height="48" align="absmiddle">&nbsp;&nbsp;macOS
 
 1. Press `Cmd + Space`, type `Terminal`, and press Enter.
 2. Type `mkdir peer && cd peer` and press Enter. This makes a folder named `peer` and moves into it.
 3. Copy and paste this command, then press Enter:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh | bash
+curl -fsSL [https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh](https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh) | bash
 ```
 
-#### 🐧 Linux and WSL2
+#### <img src="./Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;Linux and WSL2
 
 1. Open your Terminal app.
 2. Type `mkdir peer && cd peer` and press Enter. This makes a folder named `peer` and moves into it.
 3. Copy and paste this command, then press Enter:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh | bash
+curl -fsSL [https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh](https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh) | bash
 ```
 
 ### 🎉 That's it. You now have your own peer.
@@ -144,7 +144,7 @@ Vizoros is built for sharing your own content and services. Please respect copyr
 ## ✨ Why people love it
 
 | | |
-|---|---|
+| :--- | :--- |
 | 🆓 **Free** | No cost, no license fees. |
 | ⚡ **Zero configuration** | One command and you're running. Nothing to set up. |
 | 🚪 **No login required** | No accounts, no sign-ups, no passwords. Just install and go. |
@@ -171,7 +171,7 @@ Stuck, or have an idea? Open an issue. Like what you see? Give us a star ⭐ so 
 
 ## Disclaimer
 
-This software has no warranties of any kind. We are not responsible for any losses, damages, or misuse of any kind. We try our best to create high-quality software, but we reuse open source software that also makes no warranties. Please use at your own risk.
+This software has no warranties of any kind. We are not responsible for any losses, damages, or misuse of any kind. We try our best to create high-quality software, but we reuse open-source software that also makes no warranties. Please use at your own risk.
 
 ---
 
