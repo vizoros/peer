@@ -6,7 +6,8 @@
 
 <p align="center">
   <b>So simple, a 10-year-old can install it. So powerful, it's a full autonomous first-class peer of your own.</b><br>
-  Copy. Paste. Done. Free, no login, and no corporate servers: once installed, it runs on your own machines. It's all yours.<br>
+  Copy. Paste. Done. Free, no login, and no corporate servers: once installed, it runs on your own machines. <br>
+  It's all yours.<br>
   Built on a fast, lean, modern, hardened technology stack.
 </p>
 
