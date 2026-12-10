@@ -97,7 +97,7 @@ Pick your system and follow the 3 mini-steps. Each one tells you how to open a t
 3. Copy and paste this command, then press Enter:
 
 ```bat
-curl -fsSLO [https://raw.githubusercontent.com/vizoros/peer/main/install-headless.cmd](https://raw.githubusercontent.com/vizoros/peer/main/install-headless.cmd) && cmd /c install-headless.cmd
+curl -fsSLO https://raw.githubusercontent.com/vizoros/peer/main/install-headless.cmd && cmd /c install-headless.cmd
 ```
 
 *(Using WSL2? Follow the Linux steps below instead.)*
@@ -109,7 +109,7 @@ curl -fsSLO [https://raw.githubusercontent.com/vizoros/peer/main/install-headles
 3. Copy and paste this command, then press Enter:
 
 ```bash
-curl -fsSL [https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh](https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh) | bash
+curl -fsSL https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh | bash
 ```
 
 #### <img src="./Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;Linux and Windows Subsystem for Linux (WSL2)
@@ -119,7 +119,7 @@ curl -fsSL [https://raw.githubusercontent.com/vizoros/peer/main/install-headless
 3. Copy and paste this command, then press Enter:
 
 ```bash
-curl -fsSL [https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh](https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh) | bash
+curl -fsSL https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh | bash
 ```
 
 ### 🎉 That's it! You now have your own peer that others can connect to from anywhere on the internet or your local network.
