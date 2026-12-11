@@ -19,24 +19,6 @@
   <a href="mailto:vizoros.issues@gmail.com?subject=[Super%20Peer]%20GitHub%20Instructions">Support</a>
 </p>
 
-<!-- NOTE: Keep this section only for organizations that have agreed to be listed.
-Add official logo files at images/trusted-by/ibm.png and images/trusted-by/spacex.png.
-When you enable it, remove the "---" inside the comment below so you don't get two rules. -->
-
-<!--
-<h2 align="center">T R U S T E D &nbsp; B Y</h2>
-
-<p align="center">
-  <img src="images/trusted-by/ibm.png" alt="IBM" height="36">
-  &emsp;&emsp;&emsp;&emsp;&emsp;
-  <img src="images/trusted-by/spacex.png" alt="SpaceX" height="36">
-</p>
-
-<p align="center"><sub>All logos are trademarks of their respective owners.</sub></p>
-
----
--->
-
 ---
 
 ## 🚀 Up and running in 2 steps
@@ -52,9 +34,9 @@ Install them like any other app, then you're set.
 | **Memory** | Docker container needs approximately 3 GB minimum |
 | **Operating System** | Most Linux distributions, macOS, Windows 10/11 |
 | **Curl** | The curl command is a prerequisite. Ensure it is installed. On Windows and macOS, it is already installed.|
-| **Docker** | Latest stable version, installed with the **default installation** settings (required): [Docker for Mac](https://docs.docker.com/desktop/install/mac-install/) · [Docker for Windows](https://docs.docker.com/desktop/install/windows-install/) |
-| **Java** | Version 1.8 or newer/latest is the **minimum required** to install: [Adoptium Temurin](https://adoptium.net/temurin/releases/) |
 | **Permissions** | You need permission to install apps on your computer (administrator rights). Docker's installer asks for this. |
+| **Java** | Version 1.8 or newer/latest is the **minimum required** to install: [Adoptium Temurin](https://adoptium.net/temurin/releases/) |
+| **Docker** | Latest stable version, installed with the **default installation** settings (required): [Docker for Mac](https://docs.docker.com/desktop/install/mac-install/) · [Docker for Windows](https://docs.docker.com/desktop/install/windows-install/) |
 
 <details>
 <summary><img src="images/Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>Linux prerequisite and important notes</b></summary>
@@ -126,10 +108,6 @@ curl -fsSL https://raw.githubusercontent.com/vizoros/peer/main/install-headless.
 ### 🎉 That's it! You now have your own peer that others can connect to from anywhere on the internet or your local network.
 
 > 🎥 Prefer to watch? See the [video walkthroughs](https://bit.ly/vzos-youtube).
-
-<!-- Tip: add a screenshot or short GIF of the install here, e.g.
-![Install in seconds](images/install.gif)
--->
 
 ---
 
