@@ -50,7 +50,7 @@ Install them like any other app, then you're set.
 | Requirement | Details |
 | :--- | :--- |
 | **Memory** | Docker container needs approximately 3 GB minimum |
-| **Operating System** | Most Linux distributions (Debian/glibc-based), macOS, Windows 10/11 |
+| **Operating System** | Most Linux distributions, macOS, Windows 10/11 |
 | **Curl** | The curl command is a prerequisite. Ensure it is installed. On Windows and macOS, it is already installed.|
 | **Docker** | Latest stable version, installed with the **default installation** settings (required): [Docker for Mac](https://docs.docker.com/desktop/install/mac-install/) · [Docker for Windows](https://docs.docker.com/desktop/install/windows-install/) |
 | **Java** | Version 1.8 or newer/latest is the **minimum required** to install: [Adoptium Temurin](https://adoptium.net/temurin/releases/) |
