@@ -57,7 +57,7 @@ Install them like any other app, then you're set.
 | **Permissions** | You need permission to install apps on your computer (administrator rights). Docker's installer asks for this. |
 
 <details>
-<summary><img src="./Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>Linux prerequisite and important notes</b></summary>
+<summary><img src="images/Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>Linux prerequisite and important notes</b></summary>
 
 Install the required packages first:
 
@@ -71,14 +71,14 @@ If Docker commands fail with a permission error, add your user to the `docker` g
 </details>
 
 <details>
-<summary><img src="./macOS.png" alt="macOS logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>macOS prerequisite and important notes</b></summary>
+<summary><img src="images/macOS.png" alt="macOS logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>macOS prerequisite and important notes</b></summary>
 
 Bash 3.2.57+ is supported, which is the default and included in macOS; the latest Bash from [Homebrew](https://brew.sh/) is ideal.
 
 </details>
 
 <details>
-<summary><img src="./Windows.png" alt="Windows logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>Windows prerequisite and important notes</b></summary>
+<summary><img src="images/Windows.png" alt="Windows logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>Windows prerequisite and important notes</b></summary>
 
 Tested on Windows 10 and Windows 11, however, it should work Windows Server although it is untested.
 
@@ -91,7 +91,7 @@ Not officially supported: Cygwin and MSYS, although they *should* work.
 
 Pick your system and follow the 3 mini-steps. Each one tells you how to open a terminal (the window where you paste the command) and gives you the command to paste.
 
-#### <img src="./Windows.png" alt="Windows logo" height="48" align="absmiddle">&nbsp;&nbsp;Windows
+#### <img src="images/Windows.png" alt="Windows logo" height="48" align="absmiddle">&nbsp;&nbsp;Windows
 
 1. Open File Explorer and create a new folder named `peer`.
 2. Open that folder, click the address bar at the top, type `cmd`, and press Enter. A black window opens. That's your terminal.
@@ -103,7 +103,7 @@ curl -fsSLO https://raw.githubusercontent.com/vizoros/peer/main/install-headless
 
 *(Using WSL2? Follow the Linux steps below instead.)*
 
-#### <img src="./macOS.png" alt="macOS logo" height="48" align="absmiddle">&nbsp;&nbsp;macOS
+#### <img src="images/macOS.png" alt="macOS logo" height="48" align="absmiddle">&nbsp;&nbsp;macOS
 
 1. Press `Cmd + Space`, type `Terminal`, and press Enter.
 2. Type `mkdir peer && cd peer` and press Enter. This makes a folder named `peer` and moves into it.
@@ -113,7 +113,7 @@ curl -fsSLO https://raw.githubusercontent.com/vizoros/peer/main/install-headless
 curl -fsSL https://raw.githubusercontent.com/vizoros/peer/main/install-headless.sh | bash
 ```
 
-#### <img src="./Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;Linux and Windows Subsystem for Linux (WSL2)
+#### <img src="images/Linux.png" alt="Linux logo" height="48" align="absmiddle">&nbsp;&nbsp;Linux and Windows Subsystem for Linux (WSL2)
 
 1. Open your Terminal app.
 2. Type `mkdir peer && cd peer` and press Enter. This makes a folder named `peer` and moves into it.
