@@ -46,6 +46,8 @@ Install the required packages first:
 ```bash
 sudo apt install bash bind9-dnsutils ncurses openjdk-21-jre-headless
 ```
+Please ensure crontab is enabled for your account.
+
 Works in Windows Subsystem for Linux (WSL2) Ubuntu as well.
 
 If Docker commands fail with a permission error, add your user to the `docker` group or ask your administrator.
@@ -55,12 +57,16 @@ If Docker commands fail with a permission error, add your user to the `docker` g
 <details>
 <summary><img src="images/macOS.png" alt="macOS logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>macOS prerequisite and important notes</b></summary>
 
+Please ensure crontab is enabled for your account.
+
 Bash 3.2.57+ is supported, which is the default and included in macOS; the latest Bash from [Homebrew](https://brew.sh/) is ideal.
 
 </details>
 
 <details>
 <summary><img src="images/Windows.png" alt="Windows logo" height="48" align="absmiddle">&nbsp;&nbsp;<b>Windows prerequisite and important notes</b></summary>
+
+Please ensure Task Scheduler is enabled for your account.
 
 Tested on Windows 10 and Windows 11, however, it should work Windows Server although it is untested.
 
